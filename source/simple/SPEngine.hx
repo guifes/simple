@@ -161,7 +161,7 @@ class SPEngine
 		
 		_currentState.__internalUpdate(elapsed, deltaTime);
 
-		// TODO: This is allocating a small object every update unecessarily, pool?
+		// TODO: This is allocating a small object every update unecessarily, cache?
 		_eventDispatcher.dispatchEvent(new SPEvent(SPEvent.UPDATE, elapsed, deltaTime));
 		
 		if (_nextState != null)

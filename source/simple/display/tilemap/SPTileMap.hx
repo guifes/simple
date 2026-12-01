@@ -140,7 +140,7 @@ class SPTileMap extends Sprite
         }
     }
 
-//#if debug
+#if debug
 
     function updateDebug(tilemap: Tilemap, tileWidth: Int, tileHeight: Int, widthInTiles: Int, heightInTiles: Int)
     {
@@ -188,5 +188,5 @@ class SPTileMap extends Sprite
         return debug = value;
     }
 
-//#end
+#end
 }
